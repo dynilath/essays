@@ -1,0 +1,19 @@
+{
+  "name": "literature",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "keywords": [],
+  "author": "Da'Inihlus",
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "gray-matter": "^4.0.3",
+    "vitepress": "2.0.0-alpha.12"
+  }
+}
